@@ -1,0 +1,14 @@
+C:\Users\mezoz\Downloads\learn\Route\Linq01\bin\Debug\net10.0\Linq01.exe
+C:\Users\mezoz\Downloads\learn\Route\Linq01\bin\Debug\net10.0\Linq01.deps.json
+C:\Users\mezoz\Downloads\learn\Route\Linq01\bin\Debug\net10.0\Linq01.runtimeconfig.json
+C:\Users\mezoz\Downloads\learn\Route\Linq01\bin\Debug\net10.0\Linq01.dll
+C:\Users\mezoz\Downloads\learn\Route\Linq01\bin\Debug\net10.0\Linq01.pdb
+C:\Users\mezoz\Downloads\learn\Route\Linq01\obj\Debug\net10.0\Linq01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mezoz\Downloads\learn\Route\Linq01\obj\Debug\net10.0\Linq01.AssemblyInfoInputs.cache
+C:\Users\mezoz\Downloads\learn\Route\Linq01\obj\Debug\net10.0\Linq01.AssemblyInfo.cs
+C:\Users\mezoz\Downloads\learn\Route\Linq01\obj\Debug\net10.0\Linq01.csproj.CoreCompileInputs.cache
+C:\Users\mezoz\Downloads\learn\Route\Linq01\obj\Debug\net10.0\Linq01.dll
+C:\Users\mezoz\Downloads\learn\Route\Linq01\obj\Debug\net10.0\refint\Linq01.dll
+C:\Users\mezoz\Downloads\learn\Route\Linq01\obj\Debug\net10.0\Linq01.pdb
+C:\Users\mezoz\Downloads\learn\Route\Linq01\obj\Debug\net10.0\Linq01.genruntimeconfig.cache
+C:\Users\mezoz\Downloads\learn\Route\Linq01\obj\Debug\net10.0\ref\Linq01.dll
